@@ -69,6 +69,8 @@ public class CharacterController : MonoBehaviour
         if (anim != null)
         {
             float speed = Mathf.Abs(moveInput.y);
+            anim.SetFloat("Speed_f" , speed);
+            anim.SetBool("Crouch_b", isCrouching);
         }
     }
 }
